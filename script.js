@@ -27,3 +27,12 @@ const message = encodeURIComponent(
 whatsappButton.href = `https://wa.me/${whatsappNumber}?text=${message}`;
 whatsappButton.target = "_blank";
 whatsappButton.rel = "noopener noreferrer";
+// WHATSAPP BUTTON
+const whatsappButton = document.querySelector(".whatsapp-link");
+
+if (whatsappButton) {
+  whatsappButton.href =
+    "https://wa.me/447553617164?text=Hi%20Smart%20Solutions,%20I%20am%20interested%20in%20your%20services.";
+
+  whatsappButton.target = "_blank";
+}
