@@ -693,3 +693,63 @@ button {
   }
 
 }
+```css
+/* FORCE HORIZONTAL 3D SERVICES CAROUSEL */
+
+.service-carousel {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-carousel-track {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 20px;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 40px 0 50px;
+}
+
+.service-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.service-carousel-track .service-card {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 0 0 320px !important;
+  width: 320px !important;
+  min-width: 320px !important;
+  scroll-snap-align: center;
+  opacity: 0.55;
+  transform: scale(0.85);
+  transition: 0.4s ease;
+}
+
+.service-carousel-track .service-card.active {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+@media (max-width: 650px) {
+  .service-carousel-track {
+    gap: 12px;
+    padding: 30px 0 40px;
+  }
+
+  .service-carousel-track .service-card {
+    flex: 0 0 78% !important;
+    width: 78% !important;
+    min-width: 78% !important;
+  }
+
+  .service-carousel-track .service-card.active {
+    transform: scale(1);
+  }
+}
+```
