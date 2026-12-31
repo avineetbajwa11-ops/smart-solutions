@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,6 +16,139 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* 3D SERVICE CAROUSEL */
+
+    .service-carousel {
+      position: relative;
+      width: 100%;
+      margin-top: 45px;
+    }
+
+    .service-carousel-track {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      padding: 35px calc((100% - 340px) / 2) 45px;
+    }
+
+    .service-carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .service-carousel-track .service-card {
+      flex: 0 0 340px;
+      width: 340px;
+      min-width: 0;
+      opacity: 0.58;
+      transform: scale(0.84);
+      transition:
+        transform 0.45s ease,
+        opacity 0.45s ease,
+        box-shadow 0.45s ease;
+      scroll-snap-align: center;
+      border: 1px solid rgba(255,255,255,0.09);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.18);
+    }
+
+    .service-carousel-track .service-card.active {
+      opacity: 1;
+      transform: scale(1.04);
+      border-color: rgba(57,139,255,0.65);
+      box-shadow:
+        0 20px 55px rgba(0,0,0,0.38),
+        0 0 25px rgba(57,139,255,0.13);
+    }
+
+    .service-carousel-track .service-photo {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    .service-carousel-track .service-photo.full-photo {
+      object-fit: contain;
+      background: #101a29;
+    }
+
+    .carousel-controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 5px;
+    }
+
+    .carousel-arrow {
+      width: 46px;
+      height: 46px;
+      border: 1px solid rgba(57,139,255,0.5);
+      border-radius: 50%;
+      background: #101a29;
+      color: #fff;
+      font-size: 22px;
+      cursor: pointer;
+      transition: 0.25s ease;
+    }
+
+    .carousel-arrow:hover {
+      background: #398bff;
+      transform: scale(1.08);
+    }
+
+    .carousel-position {
+      color: #9aa8bb;
+      font-size: 13px;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 650px) {
+      .service-carousel-track {
+        gap: 12px;
+        padding: 28px calc((100% - 78%) / 2) 38px;
+      }
+
+      .service-carousel-track .service-card {
+        flex: 0 0 78%;
+        width: 78%;
+        transform: scale(0.88);
+      }
+
+      .service-carousel-track .service-card.active {
+        transform: scale(1);
+      }
+
+      .service-carousel-track .service-photo {
+        height: 155px;
+      }
+
+      .carousel-arrow {
+        width: 42px;
+        height: 42px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .service-carousel-track {
+        scroll-behavior: auto;
+      }
+
+      .service-carousel-track .service-card {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -146,102 +279,138 @@
 
         </div>
 
-        <div class="services-grid">
+        <div class="service-carousel">
 
-          <article class="service-card">
+          <div class="service-carousel-track" id="serviceCarousel">
 
-            <img src="IMG_4079.jpeg" alt="Professional website design" class="service-photo" style="height:60px !important; width:100px !important;">
+            <article class="service-card">
 
-            <div class="service-number">01 / WEB DESIGN</div>
-            <div class="service-icon">⌘</div>
+              <img src="IMG_4079.jpeg"
+                   alt="Professional website design"
+                   class="service-photo">
 
-            <h3>Website Design</h3>
+              <div class="service-number">01 / WEB DESIGN</div>
+              <div class="service-icon">⌘</div>
 
-            <p>
-              Professional, modern and mobile-friendly
-              websites designed to make your business
-              look its best online.
-            </p>
+              <h3>Website Design</h3>
 
-            <a href="#contact">Discuss your website ↗</a>
+              <p>
+                Professional, modern and mobile-friendly
+                websites designed to make your business
+                look its best online.
+              </p>
 
-          </article>
+              <a href="#contact">Discuss your website ↗</a>
 
-          <article class="service-card">
+            </article>
 
-            <img src="IMG_4080.jpeg" alt="Website redesign and upgrades" class="service-photo">
+            <article class="service-card">
 
-            <div class="service-number">02 / REDESIGN</div>
-            <div class="service-icon">✧</div>
+              <img src="IMG_4080.jpeg"
+                   alt="Website redesign and upgrades"
+                   class="service-photo">
 
-            <h3>Website Redesign & Upgrades</h3>
+              <div class="service-number">02 / REDESIGN</div>
+              <div class="service-icon">✧</div>
 
-            <p>
-              Transform outdated websites with fresh
-              designs, improved functionality and
-              useful new features.
-            </p>
+              <h3>Website Redesign & Upgrades</h3>
 
-            <a href="#contact">Upgrade your website ↗</a>
+              <p>
+                Transform outdated websites with fresh
+                designs, improved functionality and
+                useful new features.
+              </p>
 
-          </article>
+              <a href="#contact">Upgrade your website ↗</a>
 
-          <article class="service-card">
+            </article>
 
-            <img src="IMG_4082.jpeg" alt="Smart digital NFC business card" class="service-photo">
+            <article class="service-card">
 
-            <div class="service-number">03 / DIGITAL NFC</div>
-            <div class="service-icon">▣</div>
+              <img src="IMG_4082.jpeg"
+                   alt="Smart digital NFC business card"
+                   class="service-photo">
 
-            <h3>Smart Digital Business Cards</h3>
+              <div class="service-number">03 / DIGITAL NFC</div>
+              <div class="service-icon">▣</div>
 
-            <p>
-              Professional digital profiles connected
-              to NFC cards, featuring your website,
-              portfolio and social media links.
-            </p>
+              <h3>Smart Digital Business Cards</h3>
 
-            <a href="#contact">Explore NFC cards ↗</a>
+              <p>
+                Professional digital profiles connected
+                to NFC cards, featuring your website,
+                portfolio and social media links.
+              </p>
 
-          </article>
+              <a href="#contact">Explore NFC cards ↗</a>
 
-          <article class="service-card">
+            </article>
 
-            <img src="IMG_4083.jpeg" alt="NFC WhatsApp and Instagram keychains" class="service-photo">
+            <article class="service-card">
 
-            <div class="service-number">04 / NFC KEYCHAINS</div>
-            <div class="service-icon">⌁</div>
+              <img src="IMG_4083.jpeg"
+                   alt="NFC WhatsApp and Instagram keychains"
+                   class="service-photo">
 
-            <h3>NFC WhatsApp Keychains</h3>
+              <div class="service-number">04 / NFC KEYCHAINS</div>
+              <div class="service-icon">⌁</div>
 
-            <p>
-              Smart keychains that let people tap their
-              phone and instantly access your WhatsApp
-              contact number.
-            </p>
+              <h3>NFC WhatsApp Keychains</h3>
 
-            <a href="#contact">Get your keychain ↗</a>
+              <p>
+                Smart keychains that let people tap their
+                phone and instantly access your WhatsApp
+                contact number.
+              </p>
 
-          </article>
+              <a href="#contact">Get your keychain ↗</a>
 
-          <article class="service-card">
+            </article>
 
-            <img src="IMG_4084.jpeg" alt="NFC Google review and social media stand" class="service-photo" style="object-fit: contain !important; height: 180px !important; width: 100% !important; background: #101a29;">
+            <article class="service-card">
 
-            <div class="service-number">05 / BUSINESS GROWTH</div>
-            <div class="service-icon">◎</div>
+              <img src="IMG_4084.jpeg"
+                   alt="NFC Google review and social media stand"
+                   class="service-photo full-photo">
 
-            <h3>Review & Social Media NFC</h3>
+              <div class="service-number">05 / BUSINESS GROWTH</div>
+              <div class="service-icon">◎</div>
 
-            <p>
-              Make it easier for customers to access
-              your Google review page and follow your
-              business on social media.
-            </p>
+              <h3>Review & Social Media NFC</h3>
 
-            <a href="#contact">Explore solutions ↗</a>
+              <p>
+                Make it easier for customers to access
+                your Google review page and follow your
+                business on social media.
+              </p>
 
-          </article>
+              <a href="#contact">Explore solutions ↗</a>
+
+            </article>
+
+          </div>
+
+          <div class="carousel-controls">
+
+            <button class="carousel-arrow"
+                    id="servicePrev"
+                    type="button"
+                    aria-label="Previous service">
+              ←
+            </button>
+
+            <span class="carousel-position" id="servicePosition">
+              01 / 05
+            </span>
+
+            <button class="carousel-arrow"
+                    id="serviceNext"
+                    type="button"
+                    aria-label="Next service">
+              →
+            </button>
+
+          </div>
 
         </div>
 
@@ -337,7 +506,95 @@
 
   </footer>
 
+  <script>
+    /* SERVICE CAROUSEL */
+
+    const serviceCarousel = document.getElementById("serviceCarousel");
+    const serviceCards = document.querySelectorAll(
+      "#serviceCarousel .service-card"
+    );
+
+    const servicePrev = document.getElementById("servicePrev");
+    const serviceNext = document.getElementById("serviceNext");
+    const servicePosition = document.getElementById("servicePosition");
+
+    let activeService = 0;
+    let carouselScrollTimer;
+
+    function updateServiceCarousel() {
+      const carouselCenter =
+        serviceCarousel.getBoundingClientRect().left +
+        serviceCarousel.clientWidth / 2;
+
+      let closestIndex = 0;
+      let closestDistance = Infinity;
+
+      serviceCards.forEach((card, index) => {
+        const cardCenter =
+          card.getBoundingClientRect().left +
+          card.getBoundingClientRect().width / 2;
+
+        const distance = Math.abs(carouselCenter - cardCenter);
+
+        if (distance < closestDistance) {
+          closestDistance = distance;
+          closestIndex = index;
+        }
+
+        card.classList.remove("active");
+      });
+
+      activeService = closestIndex;
+      serviceCards[activeService].classList.add("active");
+
+      servicePosition.textContent =
+        String(activeService + 1).padStart(2, "0") +
+        " / " +
+        String(serviceCards.length).padStart(2, "0");
+    }
+
+    function goToService(index) {
+      const targetIndex = Math.max(
+        0,
+        Math.min(index, serviceCards.length - 1)
+      );
+
+      serviceCards[targetIndex].scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+        inline: "center"
+      });
+
+      activeService = targetIndex;
+    }
+
+    servicePrev.addEventListener("click", () => {
+      goToService(activeService - 1);
+    });
+
+    serviceNext.addEventListener("click", () => {
+      goToService(activeService + 1);
+    });
+
+    serviceCarousel.addEventListener("scroll", () => {
+      clearTimeout(carouselScrollTimer);
+
+      carouselScrollTimer = setTimeout(() => {
+        updateServiceCarousel();
+      }, 80);
+    });
+
+    window.addEventListener("resize", updateServiceCarousel);
+
+    window.addEventListener("load", () => {
+      updateServiceCarousel();
+    });
+
+    updateServiceCarousel();
+  </script>
+
   <script src="script.js"></script>
 
 </body>
 </html>
+```
