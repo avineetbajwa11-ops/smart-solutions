@@ -375,19 +375,33 @@ button {
 .service-card {
   background: linear-gradient(145deg, #111e30, #0e1725);
   border: 1px solid var(--border);
-  padding: 30px;
+  padding: 22px;
   border-radius: 13px;
   min-height: 305px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   transition: 0.3s;
+  overflow: hidden;
 }
 
 .service-card:hover {
   transform: translateY(-7px);
   border-color: rgba(57,139,255,0.5);
   box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+}
+
+/* SERVICE PHOTOS */
+
+.service-photo {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  display: block;
+  flex-shrink: 0;
 }
 
 .service-number {
@@ -660,6 +674,10 @@ button {
     min-height: 280px;
   }
 
+  .service-photo {
+    height: 145px;
+  }
+
   .about-content {
     grid-template-columns: 1fr;
     gap: 25px;
@@ -674,11 +692,4 @@ button {
     text-align: center;
   }
 
-.service-photo {
-  width: 100%;
-  height: 130px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 15px;
-  display: block;
 }
