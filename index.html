@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b1019">
 
-  <title>Smart Solutions | Websites & NFC Digital Solutions</title>
+  <title>Smart Solutions | Professional Website Development & NFC Solutions</title>
 
-  <meta name="description" content="Smart Solutions provides professional website design, website redesign and innovative NFC digital solutions for businesses.">
+  <meta name="description" content="Professional website development, website redesign, digital business cards and smart NFC solutions. Bespoke digital experiences built around your business.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,8 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* 3D SERVICE CAROUSEL */
+
+    /* SERVICE CAROUSEL */
 
     .service-carousel {
       position: relative;
@@ -48,10 +49,9 @@
       min-width: 0;
       opacity: 0.58;
       transform: scale(0.84);
-      transition:
-        transform 0.45s ease,
-        opacity 0.45s ease,
-        box-shadow 0.45s ease;
+      transition: transform 0.45s ease,
+                  opacity 0.45s ease,
+                  box-shadow 0.45s ease;
       scroll-snap-align: center;
       border: 1px solid rgba(255,255,255,0.09);
       box-shadow: 0 12px 35px rgba(0,0,0,0.18);
@@ -61,9 +61,8 @@
       opacity: 1;
       transform: scale(1.04);
       border-color: rgba(57,139,255,0.65);
-      box-shadow:
-        0 20px 55px rgba(0,0,0,0.38),
-        0 0 25px rgba(57,139,255,0.13);
+      box-shadow: 0 20px 55px rgba(0,0,0,0.38),
+                  0 0 25px rgba(57,139,255,0.13);
     }
 
     .service-carousel-track .service-photo {
@@ -113,7 +112,333 @@
       font-weight: 600;
     }
 
+    .service-price {
+      display: block;
+      color: #75b2ff;
+      font-size: 25px;
+      font-weight: 800;
+      margin: 15px 0;
+    }
+
+    /* DETAILED PRICING */
+
+    .pricing-section {
+      background: #0b1220;
+    }
+
+    .pricing-intro {
+      max-width: 700px;
+      margin: 15px 0 40px;
+      color: #a0adbd;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(145deg, #142137, #101a29);
+      border: 1px solid rgba(117,178,255,0.18);
+      border-radius: 20px;
+      padding: 32px;
+      transition: border-color 0.3s ease,
+                  transform 0.3s ease;
+      scroll-margin-top: 110px;
+    }
+
+    .pricing-card:hover {
+      border-color: #398bff;
+      transform: translateY(-4px);
+    }
+
+    .pricing-category {
+      color: #75b2ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .pricing-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 25px;
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .pricing-description {
+      color: #a0adbd;
+      font-size: 15px;
+      margin-bottom: 22px;
+    }
+
+    .starting-label {
+      color: #a0adbd;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .price-amount {
+      color: #75b2ff;
+      font-size: 44px;
+      font-weight: 800;
+      font-family: 'Space Grotesk', sans-serif;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    .pricing-features {
+      list-style: none;
+      border-top: 1px solid rgba(255,255,255,0.09);
+      padding: 20px 0;
+      margin: 0;
+    }
+
+    .pricing-features li {
+      position: relative;
+      padding: 8px 0 8px 25px;
+      color: #dce5f0;
+      font-size: 14px;
+    }
+
+    .pricing-features li::before {
+      content: "✓";
+      color: #54dfbd;
+      font-weight: 800;
+      position: absolute;
+      left: 0;
+    }
+
+    .pricing-note {
+      color: #9ba9bb;
+      font-size: 12px;
+      margin-bottom: 24px;
+    }
+
+    .pricing-button {
+      display: block;
+      text-align: center;
+      background: #398bff;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 15px 20px;
+      border-radius: 9px;
+      margin-top: auto;
+      transition: background 0.25s ease;
+    }
+
+    .pricing-button:hover {
+      background: #2474e4;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      color: #9ba9bb;
+      font-size: 13px;
+      margin-top: 30px;
+    }
+
+    /* HOW IT WORKS */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .process-card {
+      background: #101a29;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 16px;
+      padding: 25px;
+    }
+
+    .process-number {
+      font-size: 35px;
+      color: #75b2ff;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .process-card h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+
+    .process-card p {
+      font-size: 14px;
+      color: #a0adbd;
+    }
+
+    /* TAPCONNECT */
+
+    .tapconnect-section {
+      padding: 65px 0;
+    }
+
+    .tapconnect-box {
+      background: linear-gradient(135deg, #102633, #101a29);
+      border: 1px solid rgba(84,223,189,0.25);
+      border-radius: 24px;
+      padding: 45px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .tapconnect-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .tapconnect-logo span {
+      color: #54dfbd;
+    }
+
+    .tapconnect-box h2 {
+      font-size: clamp(26px, 4vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .tapconnect-box p {
+      color: #a0adbd;
+      max-width: 600px;
+      margin-bottom: 25px;
+    }
+
+    .tapconnect-button {
+      display: inline-block;
+      background: #54dfbd;
+      color: #0b1019;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-weight: 800;
+    }
+
+    .tapconnect-preview {
+      max-width: 290px;
+      width: 100%;
+      margin: auto;
+      padding: 25px;
+      border-radius: 22px;
+      background: #0b1019;
+      border: 1px solid rgba(84,223,189,0.3);
+      text-align: center;
+    }
+
+    .profile-avatar {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      margin: 0 auto 15px;
+      background: #183d3b;
+      color: #54dfbd;
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+      font-weight: 800;
+    }
+
+    .tapconnect-preview h3 {
+      margin-bottom: 15px;
+    }
+
+    .preview-link {
+      background: #172332;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 10px;
+      margin-top: 10px;
+      color: #dce5f0;
+      font-size: 13px;
+    }
+
+    .preview-label {
+      display: block;
+      color: #9ba9bb;
+      font-size: 10px;
+      margin-top: 15px;
+    }
+
+    /* FAQ */
+
+    .faq-section {
+      background: #0b1220;
+    }
+
+    .faq-list {
+      max-width: 850px;
+      margin: 40px auto 0;
+    }
+
+    .faq-item {
+      background: #101a29;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 12px;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      padding: 20px 24px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 23px;
+      color: #75b2ff;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-item p {
+      padding: 0 24px 22px;
+      color: #a0adbd;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* RESPONSIVE DESIGN */
+
+    @media (max-width: 900px) {
+
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .tapconnect-box {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
     @media (max-width: 650px) {
+
       .service-carousel-track {
         gap: 12px;
         padding: 28px calc((100% - 78%) / 2) 38px;
@@ -137,26 +462,62 @@
         width: 42px;
         height: 42px;
       }
+
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-card {
+        padding: 24px;
+      }
+
+      .pricing-card h3 {
+        font-size: 23px;
+      }
+
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tapconnect-box {
+        padding: 25px;
+      }
+
+      .faq-item summary {
+        padding: 18px;
+        font-size: 14px;
+      }
+
+      .faq-item p {
+        padding: 0 18px 18px;
+      }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       .service-carousel-track {
         scroll-behavior: auto;
       }
 
-      .service-carousel-track .service-card {
+      .service-carousel-track .service-card,
+      .pricing-card {
         transition: none;
       }
+
     }
+
   </style>
+
 </head>
 
 <body>
 
   <header class="header">
+
     <div class="container nav">
 
-      <a href="#" class="logo">
+      <a href="#home" class="logo">
         <span class="logo-icon">S</span>
         SMART<span>SOLUTIONS.</span>
       </a>
@@ -164,19 +525,27 @@
       <nav class="nav-links">
         <a href="#home">Home</a>
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#tapconnect">TapConnect</a>
         <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
 
-      <a href="#contact" class="nav-btn">Get a Quote ↗</a>
+      <a href="#contact" class="nav-btn">
+        Get a Quote ↗
+      </a>
 
       <button class="menu-toggle" aria-label="Open menu">
         ☰
       </button>
 
     </div>
+
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
 
     <section class="hero" id="home">
 
@@ -196,19 +565,22 @@
           </h1>
 
           <p>
-            We build professional websites and smart NFC solutions
-            that help businesses stand out, connect with customers
-            and grow online.
+            We create professional websites and smart
+            digital solutions tailored to your business.
+            Modern design, practical functionality and
+            technology that helps you connect and grow.
           </p>
 
           <div class="hero-buttons">
+
             <a href="#services" class="primary-btn">
               Explore Services ↗
             </a>
 
-            <a href="#contact" class="secondary-btn">
-              Let's Talk
+            <a href="#pricing" class="secondary-btn">
+              View Pricing
             </a>
+
           </div>
 
           <div class="hero-note">
@@ -235,7 +607,7 @@
             </div>
 
             <div class="visual-bottom">
-              <span>WEB DESIGN</span>
+              <span>WEB DEVELOPMENT</span>
               <span>NFC TECHNOLOGY</span>
             </div>
 
@@ -260,6 +632,8 @@
 
     </section>
 
+    <!-- SERVICES -->
+
     <section class="services section" id="services">
 
       <div class="container">
@@ -272,118 +646,133 @@
           </div>
 
           <p>
-            Everything your business needs to build
-            a stronger digital presence.
+            Professional digital solutions built
+            around your business and your customers.
           </p>
 
         </div>
 
         <div class="service-carousel">
 
-          <div class="service-carousel-track" id="serviceCarousel">
+          <div class="service-carousel-track"
+               id="serviceCarousel">
 
             <article class="service-card">
 
               <img src="IMG_4079.jpeg"
-                   alt="Professional website design"
+                   alt="Professional website development"
                    class="service-photo">
 
-              <div class="service-number">01 / WEB DESIGN</div>
+              <div class="service-number">
+                01 / WEB DEVELOPMENT
+              </div>
+
               <div class="service-icon">⌘</div>
 
-              <h3>Website Design</h3>
+              <h3>Professional Website Development</h3>
 
               <p>
-                Professional, modern and mobile-friendly
-                websites designed to make your business
-                look its best online.
+                Bespoke, modern and responsive websites
+                designed around your business goals.
               </p>
 
-              <a href="#contact">Discuss your website ↗</a>
+              <span class="service-price">
+                From £800
+              </span>
+
+              <a href="#website-development">
+                Explore website development ↗
+              </a>
 
             </article>
 
             <article class="service-card">
 
               <img src="IMG_4080.jpeg"
-                   alt="Website redesign and upgrades"
+                   alt="Professional website redesign"
                    class="service-photo">
 
-              <div class="service-number">02 / REDESIGN</div>
+              <div class="service-number">
+                02 / WEBSITE REDESIGN
+              </div>
+
               <div class="service-icon">✧</div>
 
               <h3>Website Redesign & Upgrades</h3>
 
               <p>
-                Transform outdated websites with fresh
-                designs, improved functionality and
-                useful new features.
+                Transform your existing website with
+                modern design, improved functionality
+                and a better customer experience.
               </p>
 
-              <a href="#contact">Upgrade your website ↗</a>
+              <span class="service-price">
+                From £500
+              </span>
+
+              <a href="#website-redesign">
+                Explore website redesign ↗
+              </a>
 
             </article>
 
             <article class="service-card">
 
               <img src="IMG_4082.jpeg"
-                   alt="Smart digital NFC business card"
+                   alt="Smart NFC digital business card"
                    class="service-photo">
 
-              <div class="service-number">03 / DIGITAL NFC</div>
+              <div class="service-number">
+                03 / DIGITAL NFC
+              </div>
+
               <div class="service-icon">▣</div>
 
-              <h3>Smart Digital Business Cards</h3>
+              <h3>NFC Digital Business Cards</h3>
 
               <p>
-                Professional digital profiles connected
-                to NFC cards, featuring your website,
-                portfolio and social media links.
+                Share your professional digital identity,
+                contact details, website and social media
+                with a single tap.
               </p>
 
-              <a href="#contact">Explore NFC cards ↗</a>
+              <span class="service-price">
+                From £40
+              </span>
 
-            </article>
-
-            <article class="service-card">
-
-              <img src="IMG_4083.jpeg"
-                   alt="NFC WhatsApp and Instagram keychains"
-                   class="service-photo">
-
-              <div class="service-number">04 / NFC KEYCHAINS</div>
-              <div class="service-icon">⌁</div>
-
-              <h3>NFC WhatsApp Keychains</h3>
-
-              <p>
-                Smart keychains that let people tap their
-                phone and instantly access your WhatsApp
-                contact number.
-              </p>
-
-              <a href="#contact">Get your keychain ↗</a>
+              <a href="#digital-business-card">
+                Explore digital business cards ↗
+              </a>
 
             </article>
 
             <article class="service-card">
 
               <img src="IMG_4084.jpeg"
-                   alt="NFC Google review and social media stand"
+                   alt="Google review and social media NFC solutions"
                    class="service-photo full-photo">
 
-              <div class="service-number">05 / BUSINESS GROWTH</div>
+              <div class="service-number">
+                04 / BUSINESS GROWTH
+              </div>
+
               <div class="service-icon">◎</div>
 
-              <h3>Review & Social Media NFC</h3>
+              <h3>Google Review & Social Media NFC</h3>
 
               <p>
-                Make it easier for customers to access
-                your Google review page and follow your
+                Make it easier for customers to leave
+                Google reviews and connect with your
                 business on social media.
               </p>
 
-              <a href="#contact">Explore solutions ↗</a>
+              <span class="service-price">
+                From £40
+              </span>
+
+              <a href="#google-review-card">
+                Explore NFC solutions ↗
+              </a>
 
             </article>
 
@@ -398,8 +787,9 @@
               ←
             </button>
 
-            <span class="carousel-position" id="servicePosition">
-              01 / 05
+            <span class="carousel-position"
+                  id="servicePosition">
+              01 / 04
             </span>
 
             <button class="carousel-arrow"
@@ -417,46 +807,651 @@
 
     </section>
 
-    <section class="about-section section" id="about">
+    <!-- DETAILED SERVICES AND PRICING -->
 
-      <div class="container about-content">
+    <section class="pricing-section section" id="pricing">
 
-        <div>
-          <span class="section-label">WHY SMART SOLUTIONS</span>
-          <h2>Making Digital <span>Work Smarter.</span></h2>
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="section-label">
+              TRANSPARENT PRICING
+            </span>
+
+            <h2>Invest in Your <span>Digital Future.</span></h2>
+          </div>
+
         </div>
 
-        <p>
-          We believe every business deserves a strong
-          digital presence. From professional websites
-          to smart NFC technology, we create practical
-          solutions that make connecting with customers
-          easier.
+        <p class="pricing-intro">
+          Every business is different. We provide
+          personalised digital solutions with clear
+          starting prices and quotations tailored to
+          your individual requirements.
+        </p>
+
+        <div class="pricing-grid">
+
+          <!-- WEBSITE DEVELOPMENT -->
+
+          <article class="pricing-card"
+                   id="website-development">
+
+            <span class="pricing-category">
+              PROFESSIONAL WEB DEVELOPMENT
+            </span>
+
+            <h3>Professional Website Development</h3>
+
+            <p class="pricing-description">
+              A bespoke digital experience designed
+              around your business, your brand and
+              your customers.
+            </p>
+
+            <span class="starting-label">Starting from</span>
+
+            <div class="price-amount">£800</div>
+
+            <ul class="pricing-features">
+              <li>Bespoke professional website design</li>
+              <li>Mobile, tablet and desktop optimisation</li>
+              <li>Modern user interface</li>
+              <li>Custom business functionality</li>
+              <li>Social media and contact integration</li>
+              <li>Search engine friendly structure</li>
+              <li>Domain and hosting setup assistance</li>
+              <li>Personalised project development</li>
+            </ul>
+
+            <p class="pricing-note">
+              Final pricing depends on your project's
+              requirements, complexity and functionality.
+            </p>
+
+            <a class="pricing-button"
+               href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20would%20like%20a%20quote%20for%20professional%20website%20development."
+               target="_blank"
+               rel="noopener noreferrer">
+              Get a Personalised Quote ↗
+            </a>
+
+          </article>
+
+          <!-- WEBSITE REDESIGN -->
+
+          <article class="pricing-card"
+                   id="website-redesign">
+
+            <span class="pricing-category">
+              WEBSITE TRANSFORMATION
+            </span>
+
+            <h3>Professional Website Redesign</h3>
+
+            <p class="pricing-description">
+              Give your existing website a fresh,
+              professional identity with improved design
+              and functionality.
+            </p>
+
+            <span class="starting-label">Starting from</span>
+
+            <div class="price-amount">£500</div>
+
+            <ul class="pricing-features">
+              <li>Modern website redesign</li>
+              <li>Improved user experience</li>
+              <li>Responsive layout improvements</li>
+              <li>Website performance improvements</li>
+              <li>Updated features and functionality</li>
+              <li>Professional brand presentation</li>
+              <li>Navigation and content improvements</li>
+            </ul>
+
+            <p class="pricing-note">
+              Final pricing depends on your existing
+              website and the improvements required.
+            </p>
+
+            <a class="pricing-button"
+               href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20would%20like%20a%20quote%20for%20website%20redesign."
+               target="_blank"
+               rel="noopener noreferrer">
+              Get a Personalised Quote ↗
+            </a>
+
+          </article>
+
+          <!-- DIGITAL BUSINESS CARD -->
+
+          <article class="pricing-card"
+                   id="digital-business-card">
+
+            <span class="pricing-category">
+              SMART DIGITAL IDENTITY
+            </span>
+
+            <h3>NFC Digital Business Card</h3>
+
+            <p class="pricing-description">
+              Connect your professional identity to a
+              smart NFC card and share your information
+              with a single tap.
+            </p>
+
+            <span class="starting-label">Starting from</span>
+
+            <div class="price-amount">£40</div>
+
+            <ul class="pricing-features">
+              <li>NFC digital business card</li>
+              <li>Personalised digital profile</li>
+              <li>Existing website integration</li>
+              <li>Social media links</li>
+              <li>WhatsApp and contact information</li>
+              <li>Google review link integration</li>
+              <li>TapConnect customer dashboard</li>
+              <li>Complete programming and setup</li>
+            </ul>
+
+            <p class="pricing-note">
+              Additional cards, custom requirements
+              and ongoing services are quoted separately.
+            </p>
+
+            <a class="pricing-button"
+               href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20am%20interested%20in%20an%20NFC%20digital%20business%20card."
+               target="_blank"
+               rel="noopener noreferrer">
+              Enquire Now ↗
+            </a>
+
+          </article>
+
+          <!-- PERSONAL WEBSITE WITH NFC -->
+
+          <article class="pricing-card"
+                   id="personal-digital-website">
+
+            <span class="pricing-category">
+              COMPLETE DIGITAL IDENTITY
+            </span>
+
+            <h3>NFC Business Card + Personal Website</h3>
+
+            <p class="pricing-description">
+              A personalised digital website connected
+              to your NFC business card, presenting
+              your professional identity in one place.
+            </p>
+
+            <span class="starting-label">Starting from</span>
+
+            <div class="price-amount">£150</div>
+
+            <ul class="pricing-features">
+              <li>NFC digital business card</li>
+              <li>Custom personal digital website</li>
+              <li>Professional introduction</li>
+              <li>Business and service information</li>
+              <li>Personal branding and photographs</li>
+              <li>Contact and social media integration</li>
+              <li>Website connected to your NFC card</li>
+              <li>Complete setup and handover</li>
+            </ul>
+
+            <p class="pricing-note">
+              Designed for personal digital introductions.
+              Full business website development is
+              quoted separately.
+            </p>
+
+            <a class="pricing-button"
+               href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20am%20interested%20in%20an%20NFC%20business%20card%20with%20a%20personal%20website."
+               target="_blank"
+               rel="noopener noreferrer">
+              Get a Personalised Quote ↗
+            </a>
+
+          </article>
+
+          <!-- GOOGLE REVIEW CARD -->
+
+          <article class="pricing-card"
+                   id="google-review-card">
+
+            <span class="pricing-category">
+              CUSTOMER ENGAGEMENT
+            </span>
+
+            <h3>NFC Google Review Card</h3>
+
+            <p class="pricing-description">
+              Give customers a simple way to access
+              your Google review page and share their
+              genuine experience.
+            </p>
+
+            <span class="starting-label">Starting from</span>
+
+            <div class="price-amount">£40</div>
+
+            <ul class="pricing-features">
+              <li>NFC Google review card</li>
+              <li>Direct Google review link</li>
+              <li>Simple tap-to-open functionality</li>
+              <li>No dedicated app required</li>
+              <li>Complete NFC programming</li>
+              <li>Ready-to-use setup</li>
+            </ul>
+
+            <p class="pricing-note">
+              Requires an existing Google Business
+              Profile with an accessible review link.
+            </p>
+
+            <a class="pricing-button"
+               href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20am%20interested%20in%20an%20NFC%20Google%20review%20card."
+               target="_blank"
+               rel="noopener noreferrer">
+              Enquire Now ↗
+            </a>
+
+          </article>
+
+          <!-- GOOGLE REVIEW AND SOCIAL MEDIA -->
+
+          <article class="pricing-card"
+                   id="review-social-media">
+
+            <span class="pricing-category">
+              SMART BUSINESS CONNECTIONS
+            </span>
+
+            <h3>NFC Google Review & Social Media</h3>
+
+            <p class="pricing-description">
+              Connect your Google review page and
+              social media platforms through one
+              convenient NFC solution.
+            </p>
+
+            <span class="starting-label">Starting from</span>
+
+            <div class="price-amount">£50</div>
+
+            <ul class="pricing-features">
+              <li>Smart NFC card</li>
+              <li>Google review integration</li>
+              <li>Instagram, Facebook and TikTok links</li>
+              <li>Personalised business landing page</li>
+              <li>Multiple links in one place</li>
+              <li>Complete programming and setup</li>
+            </ul>
+
+            <p class="pricing-note">
+              Additional products, custom features
+              and ongoing services are quoted separately.
+            </p>
+
+            <a class="pricing-button"
+               href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20am%20interested%20in%20Google%20review%20and%20social%20media%20NFC."
+               target="_blank"
+               rel="noopener noreferrer">
+              Enquire Now ↗
+            </a>
+
+          </article>
+
+        </div>
+
+        <p class="pricing-disclaimer">
+          All prices are starting prices in GBP.
+          Final costs depend on your requirements.
+          Domain registration, hosting, maintenance
+          and paid third-party services may incur
+          additional charges, which will be confirmed
+          before you approve your quotation.
         </p>
 
       </div>
 
     </section>
 
+    <!-- HOW IT WORKS -->
+
+    <section class="section" id="process">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="section-label">
+              OUR PROCESS
+            </span>
+
+            <h2>Simple Steps. <span>Smart Results.</span></h2>
+          </div>
+
+          <p>
+            A straightforward process from your
+            first enquiry to your completed project.
+          </p>
+
+        </div>
+
+        <div class="process-grid">
+
+          <article class="process-card">
+            <div class="process-number">01</div>
+            <h3>Tell Us Your Idea</h3>
+            <p>
+              Share your business goals, requirements
+              and the digital solution you need.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <div class="process-number">02</div>
+            <h3>Get Your Quote</h3>
+            <p>
+              Receive a personalised quotation based
+              on your project's requirements.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <div class="process-number">03</div>
+            <h3>Design & Develop</h3>
+            <p>
+              We create your agreed digital solution
+              and prepare it for your review.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <div class="process-number">04</div>
+            <h3>Launch & Handover</h3>
+            <p>
+              Once approved and tested, your completed
+              solution is prepared for handover.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TAPCONNECT PLATFORM -->
+
+    <section class="tapconnect-section" id="tapconnect">
+
+      <div class="container">
+
+        <div class="tapconnect-box">
+
+          <div>
+
+            <div class="tapconnect-logo">
+              Tap<span>Connect.</span>
+            </div>
+
+            <span class="section-label">
+              OUR DIGITAL PROFILE PLATFORM
+            </span>
+
+            <h2>One Tap. Endless Connections.</h2>
+
+            <p>
+              Manage your digital business identity
+              through TapConnect. Update your contact
+              information, website and social media
+              links through your own customer dashboard.
+            </p>
+
+            <a href="https://avineetbajwa11-ops.github.io/tapconnect-platform/"
+               class="tapconnect-button"
+               target="_blank"
+               rel="noopener noreferrer">
+              TapConnect Customer Login ↗
+            </a>
+
+          </div>
+
+          <div class="tapconnect-preview">
+
+            <div class="profile-avatar">TC</div>
+
+            <h3>Your Digital Profile</h3>
+
+            <div class="preview-link">Your Website</div>
+            <div class="preview-link">WhatsApp</div>
+            <div class="preview-link">Instagram</div>
+            <div class="preview-link">Google Reviews</div>
+            <div class="preview-link">Contact Information</div>
+
+            <span class="preview-label">
+              ILLUSTRATIVE PROFILE PREVIEW
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about-section section" id="about">
+
+      <div class="container about-content">
+
+        <div>
+
+          <span class="section-label">
+            WHY SMART SOLUTIONS
+          </span>
+
+          <h2>Making Digital <span>Work Smarter.</span></h2>
+
+        </div>
+
+        <p>
+          We believe every business deserves a strong
+          digital presence. Our approach combines
+          professional design, modern technology and
+          personalised service to create digital
+          solutions that work around your business.
+          From bespoke websites to innovative NFC
+          products, we focus on practical functionality,
+          professional presentation and simplicity.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="faq-section section" id="faq">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+
+            <span class="section-label">
+              FREQUENTLY ASKED QUESTIONS
+            </span>
+
+            <h2>Your Questions. <span>Answered.</span></h2>
+
+          </div>
+
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+
+            <summary>
+              How much does a professional website cost?
+            </summary>
+
+            <p>
+              Professional website development starts
+              from £800. Your final quotation depends
+              on the design, features, functionality
+              and complexity of your project.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              Can you redesign my existing website?
+            </summary>
+
+            <p>
+              Yes. Website redesign starts from £500.
+              We assess your existing website and discuss
+              the improvements you need before providing
+              a personalised quotation.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              How long does website development take?
+            </summary>
+
+            <p>
+              Delivery times depend on your project
+              requirements, complexity and the availability
+              of your content. An estimated timeline
+              will be discussed before work begins.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              Are domain and hosting costs included?
+            </summary>
+
+            <p>
+              Domain registration, hosting and paid
+              third-party services may involve additional
+              costs. These will be explained in your
+              quotation before the project begins.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              How does an NFC business card work?
+            </summary>
+
+            <p>
+              When someone taps your NFC business card
+              against a compatible smartphone with NFC
+              enabled, they can open your connected
+              digital profile or website.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              Do customers need to download an app?
+            </summary>
+
+            <p>
+              No dedicated app is required to open
+              your digital profile on a compatible
+              smartphone. TapConnect also operates
+              through a web browser.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              Can I update my digital business profile?
+            </summary>
+
+            <p>
+              Yes. TapConnect customers can update
+              their profile information and links
+              through their customer dashboard without
+              reprogramming a card linked to that profile.
+            </p>
+
+          </details>
+
+          <details class="faq-item">
+
+            <summary>
+              Can you provide ongoing website maintenance?
+            </summary>
+
+            <p>
+              Ongoing maintenance and technical support
+              can be discussed separately according to
+              your business requirements.
+            </p>
+
+          </details>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
     <section class="contact-section section" id="contact">
 
       <div class="container contact-box">
 
-        <span class="section-label">LET'S WORK TOGETHER</span>
+        <span class="section-label">
+          LET'S WORK TOGETHER
+        </span>
 
         <h2>Have a Project in Mind?</h2>
 
         <p>
-          Tell us what your business needs.
-          Get in touch for a personalised quotation.
+          Tell us about your business and what you
+          want to achieve. Let's discuss a personalised
+          digital solution built around your goals.
         </p>
 
         <a
-          href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20am%20interested%20in%20your%20services."
+          href="https://wa.me/447553617164?text=Hi%20Smart%20Solutions%2C%20I%20would%20like%20to%20discuss%20a%20project%20and%20receive%20a%20personalised%20quote."
           class="primary-btn whatsapp-link"
           target="_blank"
           rel="noopener noreferrer">
+
           Get a Quote on WhatsApp ↗
+
         </a>
 
         <span class="contact-small">
@@ -469,108 +1464,168 @@
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer class="footer">
 
     <div class="container footer-content">
 
-      <a href="#" class="logo">
+      <a href="#home" class="logo">
         <span class="logo-icon">S</span>
         SMART<span>SOLUTIONS.</span>
       </a>
 
-      <p>Smart digital solutions for modern businesses.</p>
+      <p>
+        Professional digital solutions for modern businesses.
+      </p>
 
-      <span>© 2026 Smart Solutions. All rights reserved.</span>
+      <span>
+        © <span id="currentYear">2027</span>
+        Smart Solutions. All rights reserved.
+      </span>
 
     </div>
 
   </footer>
 
+  <!-- SERVICE CAROUSEL SCRIPT -->
+
   <script>
-    /* SERVICE CAROUSEL */
 
-    const serviceCarousel = document.getElementById("serviceCarousel");
-    const serviceCards = document.querySelectorAll(
-      "#serviceCarousel .service-card"
-    );
+    (() => {
 
-    const servicePrev = document.getElementById("servicePrev");
-    const serviceNext = document.getElementById("serviceNext");
-    const servicePosition = document.getElementById("servicePosition");
+      const serviceCarousel =
+        document.getElementById("serviceCarousel");
 
-    let activeService = 0;
-    let carouselScrollTimer;
+      const serviceCards =
+        serviceCarousel.querySelectorAll(".service-card");
 
-    function updateServiceCarousel() {
-      const carouselCenter =
-        serviceCarousel.getBoundingClientRect().left +
-        serviceCarousel.clientWidth / 2;
+      const servicePrev =
+        document.getElementById("servicePrev");
 
-      let closestIndex = 0;
-      let closestDistance = Infinity;
+      const serviceNext =
+        document.getElementById("serviceNext");
 
-      serviceCards.forEach((card, index) => {
-        const cardCenter =
-          card.getBoundingClientRect().left +
-          card.getBoundingClientRect().width / 2;
+      const servicePosition =
+        document.getElementById("servicePosition");
 
-        const distance = Math.abs(carouselCenter - cardCenter);
-
-        if (distance < closestDistance) {
-          closestDistance = distance;
-          closestIndex = index;
-        }
-
-        card.classList.remove("active");
-      });
-
-      activeService = closestIndex;
-      serviceCards[activeService].classList.add("active");
-
-      servicePosition.textContent =
-        String(activeService + 1).padStart(2, "0") +
-        " / " +
-        String(serviceCards.length).padStart(2, "0");
-    }
-
-    function goToService(index) {
-      const targetIndex = Math.max(
-        0,
-        Math.min(index, serviceCards.length - 1)
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
       );
 
-      serviceCards[targetIndex].scrollIntoView({
-        behavior: "smooth",
-        block: "nearest",
-        inline: "center"
+      let activeService = 0;
+      let carouselScrollTimer;
+
+      function updateServiceCarousel() {
+
+        const carouselCenter =
+          serviceCarousel.getBoundingClientRect().left +
+          serviceCarousel.clientWidth / 2;
+
+        let closestIndex = 0;
+        let closestDistance = Infinity;
+
+        serviceCards.forEach((card, index) => {
+
+          const rect = card.getBoundingClientRect();
+
+          const cardCenter =
+            rect.left + rect.width / 2;
+
+          const distance =
+            Math.abs(carouselCenter - cardCenter);
+
+          if (distance < closestDistance) {
+            closestDistance = distance;
+            closestIndex = index;
+          }
+
+        });
+
+        activeService = closestIndex;
+
+        serviceCards.forEach((card, index) => {
+          card.classList.toggle(
+            "active",
+            index === activeService
+          );
+        });
+
+        servicePosition.textContent =
+          String(activeService + 1).padStart(2, "0") +
+          " / " +
+          String(serviceCards.length).padStart(2, "0");
+
+      }
+
+      function goToService(index) {
+
+        const targetIndex = Math.max(
+          0,
+          Math.min(index, serviceCards.length - 1)
+        );
+
+        const card = serviceCards[targetIndex];
+
+        const cardRect = card.getBoundingClientRect();
+
+        const trackRect =
+          serviceCarousel.getBoundingClientRect();
+
+        const targetScroll =
+          serviceCarousel.scrollLeft +
+          cardRect.left -
+          trackRect.left +
+          cardRect.width / 2 -
+          serviceCarousel.clientWidth / 2;
+
+        serviceCarousel.scrollTo({
+          left: targetScroll,
+          behavior: reducedMotion.matches
+            ? "auto"
+            : "smooth"
+        });
+
+        activeService = targetIndex;
+
+      }
+
+      servicePrev.addEventListener("click", () => {
+        goToService(activeService - 1);
       });
 
-      activeService = targetIndex;
-    }
+      serviceNext.addEventListener("click", () => {
+        goToService(activeService + 1);
+      });
 
-    servicePrev.addEventListener("click", () => {
-      goToService(activeService - 1);
-    });
+      serviceCarousel.addEventListener("scroll", () => {
 
-    serviceNext.addEventListener("click", () => {
-      goToService(activeService + 1);
-    });
+        clearTimeout(carouselScrollTimer);
 
-    serviceCarousel.addEventListener("scroll", () => {
-      clearTimeout(carouselScrollTimer);
+        carouselScrollTimer = setTimeout(
+          updateServiceCarousel,
+          80
+        );
 
-      carouselScrollTimer = setTimeout(() => {
-        updateServiceCarousel();
-      }, 80);
-    });
+      }, { passive: true });
 
-    window.addEventListener("resize", updateServiceCarousel);
+      window.addEventListener(
+        "resize",
+        updateServiceCarousel
+      );
 
-    window.addEventListener("load", () => {
+      window.addEventListener(
+        "load",
+        updateServiceCarousel
+      );
+
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+
       updateServiceCarousel();
-    });
 
-    updateServiceCarousel();
+    })();
+
   </script>
 
   <script src="script.js"></script>
